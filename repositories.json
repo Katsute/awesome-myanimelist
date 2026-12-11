@@ -47,6 +47,14 @@
         ]
     },
     {
+        "repository": "https://github.com/idarkalex/MALPlus",
+        "category": [
+            "Android",
+            "Client",
+            "ListTracker"
+        ]
+    },
+    {
         "repository": "infanf/myanili",
         "category": [
             "List Tracker",
