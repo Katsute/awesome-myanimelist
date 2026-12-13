@@ -40,7 +40,7 @@
 
 <h3><a href="https://github.com/axiel7"><img src="https://avatars.githubusercontent.com/u/12379835?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/axiel7/MoeList">axiel7/MoeList</a></h3>
 
-<sup>Kotlin • ⭐ 659 • Updated October 9, 2026
+<sup>Kotlin • ⭐ 660 • Updated October 9, 2026
 
 Another unofficial Android MAL client
 
@@ -56,6 +56,12 @@ Sushi is a modern and minimal android client for MyAnimeList
 
 Not so small client app for Myanimelist.net - Windows 10 UWP & Android
 
+<h3><a href="https://github.com/idarkalex"><img src="https://avatars.githubusercontent.com/u/166436655?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/idarkalex/MALPlus">idarkalex/MALPlus</a></h3>
+
+<sup>C# • ⭐ 10 • Updated December 6, 2026
+
+Fast, ad-free MyAnimeList client for Android & Windows. Built-in AnimeThemes OP/ED streaming, manga tracking, and zero telemetry.
+
 <h3><a href="https://github.com/Sharkaboi"><img src="https://avatars.githubusercontent.com/u/53013721?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/Sharkaboi/MediaHub">Sharkaboi/MediaHub</a></h3>
 
 <sup>Kotlin • ⭐ 59 • Updated November 26, 2022
@@ -64,7 +70,7 @@ A simple, easy to use MyAnimeList android client alternative.
 
 <h3><a href="https://github.com/SyHaqi"><img src="https://avatars.githubusercontent.com/u/105469883?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/SyHaqi/kiko">SyHaqi/kiko</a></h3>
 
-<sup>Kotlin • ⭐ 30 • Updated December 3, 2026
+<sup>Kotlin • ⭐ 31 • Updated December 13, 2026
 
 Yet another MyAnimeList client app
 
@@ -74,7 +80,7 @@ Yet another MyAnimeList client app
 
 <h3><a href="https://github.com/MALSync"><img src="https://avatars.githubusercontent.com/u/63724565?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/MALSync/MALSync">MALSync/MALSync</a></h3>
 
-<sup>TypeScript • ⭐ 3047 • Updated December 5, 2026
+<sup>TypeScript • ⭐ 3054 • Updated December 12, 2026
 
 Integrates MyAnimeList/AniList/Kitsu/Simkl into various sites, with auto episode tracking.
 
@@ -90,13 +96,19 @@ Not so small client app for Myanimelist.net - Windows 10 UWP & Android
 
 <h3><a href="https://github.com/erengy"><img src="https://avatars.githubusercontent.com/u/1078430?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/erengy/taiga">erengy/taiga</a></h3>
 
-<sup>C++ • ⭐ 2346 • Updated November 15, 2026
+<sup>C++ • ⭐ 2351 • Updated December 7, 2026
 
 A lightweight anime tracker for Windows
 
+<h3><a href="https://github.com/idarkalex"><img src="https://avatars.githubusercontent.com/u/166436655?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/idarkalex/MALPlus">idarkalex/MALPlus</a></h3>
+
+<sup>C# • ⭐ 10 • Updated December 6, 2026
+
+Fast, ad-free MyAnimeList client for Android & Windows. Built-in AnimeThemes OP/ED streaming, manga tracking, and zero telemetry.
+
 <h3><a href="https://github.com/JICA98"><img src="https://avatars.githubusercontent.com/u/44204157?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/JICA98/DailyAL">JICA98/DailyAL</a></h3>
 
-<sup>Dart • ⭐ 387 • Updated May 2, 2026
+<sup>Dart • ⭐ 389 • Updated December 12, 2026
 
 DailyAL - MyAnimeList Client
 
@@ -122,7 +134,7 @@ Easy customisation of list designs for MyAnimeList.
 
 <h3><a href="https://github.com/axiel7"><img src="https://avatars.githubusercontent.com/u/12379835?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/axiel7/MoeList">axiel7/MoeList</a></h3>
 
-<sup>Kotlin • ⭐ 659 • Updated October 9, 2026
+<sup>Kotlin • ⭐ 660 • Updated October 9, 2026
 
 Another unofficial Android MAL client
 
@@ -140,19 +152,19 @@ Not so small client app for Myanimelist.net - Windows 10 UWP & Android
 
 <h3><a href="https://github.com/erengy"><img src="https://avatars.githubusercontent.com/u/1078430?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/erengy/taiga">erengy/taiga</a></h3>
 
-<sup>C++ • ⭐ 2346 • Updated November 15, 2026
+<sup>C++ • ⭐ 2351 • Updated December 7, 2026
 
 A lightweight anime tracker for Windows
 
 <h3><a href="https://github.com/infanf"><img src="https://avatars.githubusercontent.com/u/8826710?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/infanf/myanili">infanf/myanili</a></h3>
 
-<sup>TypeScript • ⭐ 24 • Updated November 24, 2026
+<sup>TypeScript • ⭐ 23 • Updated December 7, 2026
 
 MyAnimeList web client with trakt.tv, AniList, Kitsu, aniSearch, Shikimori, Manga-Updates, SIMKL, Annict, MangaBaka, Bangumi and LiveChart integration
 
 <h3><a href="https://github.com/MALSync"><img src="https://avatars.githubusercontent.com/u/63724565?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/MALSync/MALSync">MALSync/MALSync</a></h3>
 
-<sup>TypeScript • ⭐ 3047 • Updated December 5, 2026
+<sup>TypeScript • ⭐ 3054 • Updated December 12, 2026
 
 Integrates MyAnimeList/AniList/Kitsu/Simkl into various sites, with auto episode tracking.
 
@@ -180,7 +192,7 @@ A local MyAnimeList API
 
 <h3><a href="https://github.com/jikan-me"><img src="https://avatars.githubusercontent.com/u/30051078?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/jikan-me/jikan">jikan-me/jikan</a></h3>
 
-<sup>PHP • ⭐ 1096 • Updated November 20, 2026
+<sup>PHP • ⭐ 1097 • Updated November 20, 2026
 
 Unofficial MyAnimeList PHP+REST API which provides functions other than the official API
 
@@ -214,7 +226,7 @@ Cluster and visualize relationships between anime on MyAnimeList
 
 <h3><a href="https://github.com/MAL-Dubs"><img src="https://avatars.githubusercontent.com/u/89120441?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/MAL-Dubs/MAL-Dubs">MAL-Dubs/MAL-Dubs</a></h3>
 
-<sup>JavaScript • ⭐ 61 • Updated December 6, 2026
+<sup>JavaScript • ⭐ 61 • Updated December 13, 2026
 
 MAL Dubs is a userscript which labels over 5300 English dubbed titles on MyAnimeList.net and adds a Dubbed filter to search, seasonal and top anime pages.
 
@@ -230,13 +242,13 @@ Web API to match similar MyAnimeList users and get anime recommendations
 
 <h3><a href="https://github.com/infanf"><img src="https://avatars.githubusercontent.com/u/8826710?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/infanf/myanili">infanf/myanili</a></h3>
 
-<sup>TypeScript • ⭐ 24 • Updated November 24, 2026
+<sup>TypeScript • ⭐ 23 • Updated December 7, 2026
 
 MyAnimeList web client with trakt.tv, AniList, Kitsu, aniSearch, Shikimori, Manga-Updates, SIMKL, Annict, MangaBaka, Bangumi and LiveChart integration
 
 <h3><a href="https://github.com/rl404"><img src="https://avatars.githubusercontent.com/u/8389774?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/rl404/sekai">rl404/sekai</a></h3>
 
-<sup>TypeScript • ⭐ 12 • Updated December 6, 2026
+<sup>TypeScript • ⭐ 12 • Updated December 10, 2026
 
 Convert your MyAnimeList anime list to force-directed graph and see your anime world.
 
