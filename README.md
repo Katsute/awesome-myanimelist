@@ -52,15 +52,15 @@ Sushi is a modern and minimal android client for MyAnimeList
 
 <h3><a href="https://github.com/Drutol"><img src="https://avatars.githubusercontent.com/u/6102530?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/Drutol/MALClient">Drutol/MALClient</a></h3>
 
-<sup>C# • ⭐ 382 • Updated August 6, 2024
+<sup>C# • ⭐ 383 • Updated August 6, 2024
 
 Not so small client app for Myanimelist.net - Windows 10 UWP & Android
 
 <h3><a href="https://github.com/idarkalex"><img src="https://avatars.githubusercontent.com/u/166436655?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/idarkalex/MALPlus">idarkalex/MALPlus</a></h3>
 
-<sup>C# • ⭐ 10 • Updated December 6, 2026
+<sup>C# • ⭐ 10 • Updated December 13, 2026
 
-Fast, ad-free MyAnimeList client for Android & Windows. Built-in AnimeThemes OP/ED streaming, manga tracking, and zero telemetry.
+Open-source, ad-free MyAnimeList (MAL) app for Android & Windows. Track anime & manga, stream AnimeThemes OP/EDs, 16 AMOLED themes, zero telemetry.
 
 <h3><a href="https://github.com/Sharkaboi"><img src="https://avatars.githubusercontent.com/u/53013721?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/Sharkaboi/MediaHub">Sharkaboi/MediaHub</a></h3>
 
@@ -80,7 +80,7 @@ Yet another MyAnimeList client app
 
 <h3><a href="https://github.com/MALSync"><img src="https://avatars.githubusercontent.com/u/63724565?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/MALSync/MALSync">MALSync/MALSync</a></h3>
 
-<sup>TypeScript • ⭐ 3054 • Updated December 12, 2026
+<sup>TypeScript • ⭐ 3055 • Updated December 13, 2026
 
 Integrates MyAnimeList/AniList/Kitsu/Simkl into various sites, with auto episode tracking.
 
@@ -90,7 +90,7 @@ Integrates MyAnimeList/AniList/Kitsu/Simkl into various sites, with auto episode
 
 <h3><a href="https://github.com/Drutol"><img src="https://avatars.githubusercontent.com/u/6102530?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/Drutol/MALClient">Drutol/MALClient</a></h3>
 
-<sup>C# • ⭐ 382 • Updated August 6, 2024
+<sup>C# • ⭐ 383 • Updated August 6, 2024
 
 Not so small client app for Myanimelist.net - Windows 10 UWP & Android
 
@@ -102,9 +102,9 @@ A lightweight anime tracker for Windows
 
 <h3><a href="https://github.com/idarkalex"><img src="https://avatars.githubusercontent.com/u/166436655?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/idarkalex/MALPlus">idarkalex/MALPlus</a></h3>
 
-<sup>C# • ⭐ 10 • Updated December 6, 2026
+<sup>C# • ⭐ 10 • Updated December 13, 2026
 
-Fast, ad-free MyAnimeList client for Android & Windows. Built-in AnimeThemes OP/ED streaming, manga tracking, and zero telemetry.
+Open-source, ad-free MyAnimeList (MAL) app for Android & Windows. Track anime & manga, stream AnimeThemes OP/EDs, 16 AMOLED themes, zero telemetry.
 
 <h3><a href="https://github.com/JICA98"><img src="https://avatars.githubusercontent.com/u/44204157?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/JICA98/DailyAL">JICA98/DailyAL</a></h3>
 
@@ -146,7 +146,7 @@ Sushi is a modern and minimal android client for MyAnimeList
 
 <h3><a href="https://github.com/Drutol"><img src="https://avatars.githubusercontent.com/u/6102530?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/Drutol/MALClient">Drutol/MALClient</a></h3>
 
-<sup>C# • ⭐ 382 • Updated August 6, 2024
+<sup>C# • ⭐ 383 • Updated August 6, 2024
 
 Not so small client app for Myanimelist.net - Windows 10 UWP & Android
 
@@ -164,7 +164,7 @@ MyAnimeList web client with trakt.tv, AniList, Kitsu, aniSearch, Shikimori, Mang
 
 <h3><a href="https://github.com/MALSync"><img src="https://avatars.githubusercontent.com/u/63724565?v=4" width="25" height="25"></a>&nbsp;<a href="https://github.com/MALSync/MALSync">MALSync/MALSync</a></h3>
 
-<sup>TypeScript • ⭐ 3054 • Updated December 12, 2026
+<sup>TypeScript • ⭐ 3055 • Updated December 13, 2026
 
 Integrates MyAnimeList/AniList/Kitsu/Simkl into various sites, with auto episode tracking.
 
